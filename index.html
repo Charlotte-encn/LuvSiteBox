@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <title>Joyeux Noël !</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bowlby+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section id="accueil">
+    <h1 id="accueil-titre"></h1>
+    <p id="accueil-texte"></p>
+    <button id="btn-lancer" type="button"></button>
+  </section>
+
+  <div id="scene" hidden>
+    <div id="cats"></div>
+    <h2 id="titre"></h2>
+    <button id="reset" type="button">Reset</button>
+  </div>
+
+  <!-- Petit DJ : apparaît quand une musique se lance -->
+  <div id="dj" hidden>
+    <div id="dj-img"></div>
+    <button id="dj-btn" type="button">⏸</button>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="effets.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
